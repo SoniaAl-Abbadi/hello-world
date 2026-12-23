@@ -1,6 +1,7 @@
 # Hello World
 
 My first Git repository for practicing Git and GitHub.
+
 ## Check Yourself
 
 1. Why is it better to make two small commits instead of one?
